@@ -1,0 +1,31 @@
+{
+  "name": "tick-harberger",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A Uniswap v4 hook that leases the right to set the swap fee for each tick range of a pool under a Harberger tax: holders name their own price, pay rent on it while the price sits in their range, and anyone can take it by paying that price. Unaudited.",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nirholas/tick-harberger.git"
+  },
+  "homepage": "https://tick-harberger.pages.dev",
+  "keywords": [
+    "uniswap",
+    "uniswap-v4",
+    "uniswap-v4-hooks",
+    "uniswap-hooks",
+    "hooks",
+    "amm",
+    "solidity",
+    "defi",
+    "harberger-tax",
+    "fee-auction",
+    "tick-ranges",
+    "foundry"
+  ],
+  "scripts": {
+    "build": "node web/build.mjs",
+    "contracts:build": "forge build",
+    "contracts:test": "forge test"
+  }
+}
